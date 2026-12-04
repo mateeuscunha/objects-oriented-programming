@@ -1,0 +1,7 @@
+#BlueJ class context
+#Fri Dec 04 17:11:32 BRT 2026
+comment0.target=PizzaMarguerita
+comment1.target=PizzaMarguerita()
+comment1.text=\n Construtor para objetos da classe PizzaMarguerita\n
+comment2.target=void adicionarIngredientesMarguerita()
+numComments=3

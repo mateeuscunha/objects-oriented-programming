@@ -1,0 +1,13 @@
+#BlueJ class context
+#Fri Dec 04 17:01:43 BRT 2026
+comment0.target=HistoricoUsuario
+comment0.text=\n Escreva uma descri\u00E7\u00E3o da classe HistoricoUsuario aqui.\n \n @author (seu nome) \n @version (um n\u00FAmero da vers\u00E3o ou uma data)\n
+comment1.params=usuario
+comment1.target=HistoricoUsuario(Usuario)
+comment1.text=\n Construtor para objetos da classe HistoricoUsuario\n
+comment2.params=filme
+comment2.target=void adicionarFilmeAoHistorico(Filme)
+comment3.params=serie
+comment3.target=void adicionarSerieAoHistorico(Serie)
+comment4.target=int obterTempoTotal()
+numComments=5

@@ -1,0 +1,7 @@
+#BlueJ class context
+#Fri Dec 04 17:01:36 BRT 2026
+comment0.target=Usuario
+comment0.text=\n Escreva uma descri\u00E7\u00E3o da classe Usuario aqui.\n \n @author (seu nome) \n @version (um n\u00FAmero da vers\u00E3o ou uma data)\n
+comment1.target=Usuario()
+comment1.text=\n Construtor para objetos da classe Usuario\n
+numComments=2
